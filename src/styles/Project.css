@@ -1,0 +1,17 @@
+/*
+  Project.css
+  - Styles untuk layout grid daftar proyek
+  - Mengatur responsif kolom dan jarak antar kartu
+*/
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 32px;
+}
+
+@media (max-width: 480px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
